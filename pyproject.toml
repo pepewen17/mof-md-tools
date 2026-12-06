@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mof-md-tools"
+version = "0.1.0"
+description = "Periodic geometry, contact analysis and cluster Hessian tools for molecular simulations"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.scripts]
+mof-seminario = "mof_md_tools.modified_seminario:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
