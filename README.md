@@ -62,3 +62,7 @@ Supply a native ORCA Cartesian Hessian, a matching optimized XYZ in ångströms,
 The extractor checks Hessian symmetry, atom ordering, optimized coordinates, low frequencies and conflicting atom-type assignments. The JSON diagnostics retain per-term projections and units. The output uses the AMBER harmonic convention `E = K(q − q₀)²`, with bond constants in kcal mol⁻¹ Å⁻² and angle constants in kcal mol⁻¹ rad⁻². Use the resulting fragment parameters as candidates for a separate force-field benchmark.
 
 The bond and angle projections follow Allen, Payne and Cole, *Harmonic Force Constants for Molecular Mechanics Force Fields via Hessian Matrix Projection*, J. Chem. Theory Comput. **14** (2018), 274–281. [Method paper](https://doi.org/10.1021/acs.jctc.7b00785)
+
+## License
+
+This software is available under the [MIT License](LICENSE).
